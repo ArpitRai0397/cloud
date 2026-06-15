@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="equal-experts">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/equal-experts.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
